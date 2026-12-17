@@ -8,7 +8,14 @@ const experiences = [
     period: 'Jan 2026 – Aug 2026 · 8 mos',
     location: 'Toronto, Ontario, Canada · On-site',
     current: false,
-    bullets: [],
+    bullets: [
+      'Led the end-to-end development of a full-stack automation analytics dashboard, integrating APIs, Python, SQLite and Jira data.',
+      'Reduced reporting preparation time by an estimated 95% through automated report generation and scheduled email reporting.',
+      'Developed interactive analytics to track automation performance, execution history and estimated time savings, supporting data-driven decision-making.',
+      'Improved the reliability and traceability of automation savings through data validation, reconciliation and workload-based calculations.',
+      'Designed an XGBoost machine learning forecasting approach to predict future automation savings using historical data.',
+      'Automated SQL Server data quality checks across 10+ tables, generated HTML validation reports and conducted quality engineering testing.',
+    ],
     color: '#669593',
   },
   {
