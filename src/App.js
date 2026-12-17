@@ -24,18 +24,16 @@ function App() {
     document.body.className = theme;
   }, [theme]);
 
-  // On page load, scroll to the saved section if available
+  // Always start at the top after a page reload.
   useEffect(() => {
-    const currentSection = localStorage.getItem('currentSection');
-    if (currentSection) {
-      const element = document.getElementById(currentSection);
-      if (element) {
-        // Timeout to ensure elements are rendered
-        setTimeout(() => {
-          element.scrollIntoView({ behavior: 'smooth' });
-        }, 100);
-      }
-    }
+    const previousScrollRestoration = window.history.scrollRestoration;
+    window.history.scrollRestoration = 'manual';
+    localStorage.removeItem('currentSection');
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+
+    return () => {
+      window.history.scrollRestoration = previousScrollRestoration;
+    };
   }, []);
 
 

@@ -8,7 +8,6 @@ const Header = ({ toggleTheme, currentTheme }) => {
   const handleNavClick = (e, targetId) => {
     e.preventDefault();
     setMenuOpen(false);
-    localStorage.setItem('currentSection', targetId);
     const targetElement = document.getElementById(targetId);
     if (targetElement) {
       targetElement.scrollIntoView({ behavior: 'smooth' });
