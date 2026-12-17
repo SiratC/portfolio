@@ -9,12 +9,10 @@ const About = () => {
         </h2>
         <div className="section-divider"></div>
         <p>
-    Hi! I’m a full-time Computer Science student currently working at RBC as an Automation Analyst co-op for 8 months.
-    I’m passionate about AI and currently diving deep into cybersecurity through platforms 
-    like TryHackMe and working toward certifications.
-    Outside of school, I work part-time and build side projects to keep growing. 
-    I also make digital art, which keeps my creativity flowing and 
-    gives me a fresh lens on tech. 
+    Hi! I’m a full-time Computer Science student who worked at RBC as an Automation Analyst co-op for 8 months.
+    I’m passionate about AI and currently diving deep into cybersecurity through platforms like TryHackMe and working toward certifications.
+    Outside of school, I work part-time and build side projects to keep growing.
+    I also make digital art, which keeps my creativity flowing and gives me a fresh lens on tech.
         </p>
       </div>
       <div className="photo-frame">
